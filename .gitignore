@@ -1,0 +1,39 @@
+# Secrets and machine-local config
+.env
+state/secrets/
+state/install.log
+state/machine-profile.json
+state/run-counts.json
+
+# AzerothCore build artifacts
+azerothcore/
+azerothcore-wotlk/
+ac-build/
+ac-source/
+ac-data/
+server/
+build/
+
+# WoW client extraction outputs
+vmaps/
+mmaps/
+maps/
+dbc/
+Cameras/
+gt/
+
+# Databases
+*.sql.gz
+data/sql/base/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
